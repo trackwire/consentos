@@ -1,5 +1,11 @@
 # @trackwire/consentos
 
+## 0.2.1
+
+### Patch Changes
+
+- 98d35cb: Show the TrackWire logo and package badges in the README.
+
 ## 0.2.0
 
 ### Minor Changes
